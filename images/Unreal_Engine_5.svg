@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="ue-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="85" fill="url(#ue-gradient)"/>
+  <path d="M 75 65 
+           L 75 125 
+           L 95 125 
+           L 95 85 
+           L 105 85 
+           L 105 125 
+           L 125 125 
+           L 125 65 
+           Z" 
+        fill="white"
+        stroke="white"
+        stroke-width="4"
+        stroke-linejoin="round"/>
+  <text x="100" y="178" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="white" text-anchor="middle">UNREAL ENGINE 5</text>
+</svg>
