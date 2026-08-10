@@ -3,9 +3,371 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>나의 첫 포트폴리오 화면2/title>
+  <meta name="description" content="REFLEACTION - 1인 개발 스튜디오와 대표작 《여우비》를 소개하는 포트폴리오">
+  <title>REFLEACTION - 1인 개발 스튜디오</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang&family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <h1>Home</h1>
+<body class="bg-gray-50 text-gray-900 font-sans">
+  
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm shadow-sm z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center space-x-2">
+        <div class="w-8 h-8 bg-gradient-to-br from-blue-600 to-purple-600 rounded-lg flex items-center justify-center">
+          <span class="text-white font-bold text-sm">R</span>
+        </div>
+        <h1 class="text-xl font-serif font-bold text-gray-900">REFLEACTION</h1>
+      </div>
+      
+      <nav class="hidden md:flex items-center space-x-6">
+        <a href="#home" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">프로젝트 소개</a>
+        <a href="#dev" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">개발자 소개</a>
+        <a href="#game" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">여우비</a>
+        <a href="#devlog" class="nav-link text-gray-600 hover:text-blue-600 transition-colors font-medium">Devlog</a>
+      </nav>
+      
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gray-100">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+      <nav class="flex flex-col px-4 py-2 space-y-2">
+        <a href="#home" class="mobile-nav-link block px-4 py-2 rounded-lg hover:bg-gray-100 text-gray-600">프로젝트 소개</a>
+        <a href="#dev" class="mobile-nav-link block px-4 py-2 rounded-lg hover:bg-gray-100 text-gray-600">개발자 소개</a>
+        <a href="#game" class="mobile-nav-link block px-4 py-2 rounded-lg hover:bg-gray-100 text-gray-600">여우비</a>
+        <a href="#devlog" class="mobile-nav-link block px-4 py-2 rounded-lg hover:bg-gray-100 text-gray-600">Devlog</a>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- Main Content -->
+  <main class="pt-20">
+    
+    <!-- Home Section -->
+    <section id="home" class="section min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-50 to-purple-50">
+      <div class="max-w-4xl mx-auto px-4 py-16 text-center">
+        <div class="mb-8">
+          <div class="w-24 h-24 bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+            <span class="text-white font-bold text-4xl">R</span>
+          </div>
+          <h2 class="text-4xl md:text-5xl font-serif font-bold text-gray-900 mb-4">REFLEACTION</h2>
+          <p class="text-xl text-gray-600 mb-2">1인 개발 스튜디오</p>
+        </div>
+        
+        <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12 text-left">
+          <h3 class="text-2xl font-serif font-bold text-gray-900 mb-6">프로젝트 소개</h3>
+          
+          <div class="space-y-6">
+            <div>
+              <h4 class="text-lg font-semibold text-gray-800 mb-2">REFLEACTION 소개</h4>
+              <p class="text-gray-600 leading-relaxed">
+                REFLEACTION은 창의적인 게임 개발을 목표로 하는 1인 개발 스튜디오입니다.
+                독창적인 아이디어와 열정으로 플레이어들에게 새로운 경험을 제공합니다.
+              </p>
+            </div>
+            
+            <div>
+              <h4 class="text-lg font-semibold text-gray-800 mb-2">활동 포부</h4>
+              <p class="text-gray-600 leading-relaxed">
+                다양한 장르의 게임을 개발하며, 기술적 도전과 예술적 표현의 균형을 추구합니다.
+                지속적인 학습과 실험을 통해 게임 개발의 가능성을 확장하고자 합니다.
+              </p>
+            </div>
+            
+            <div>
+              <h4 class="text-lg font-semibold text-gray-800 mb-2">프로젝트 목적</h4>
+              <p class="text-gray-600 leading-relaxed">
+                개인 포트폴리오로서 개발 역량을 보여주고, 동시에 게임 개발 과정을 기록하여
+                다른 개발자들과 지식을 공유하고 성장의 기회를 만들고자 합니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Developer Section -->
+    <section id="dev" class="section min-h-screen flex items-center justify-center bg-white">
+      <div class="max-w-4xl mx-auto px-4 py-16">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-12 text-center">개발자 소개</h2>
+        
+        <div class="bg-gradient-to-br from-gray-50 to-blue-50 rounded-2xl shadow-lg p-8 md:p-12">
+          <div class="flex flex-col md:flex-row items-center md:items-start gap-8 mb-8">
+            <div class="w-32 h-32 bg-gradient-to-br from-blue-600 to-purple-600 rounded-full flex items-center justify-center flex-shrink-0">
+              <span class="text-white font-bold text-4xl">re</span>
+            </div>
+            <div>
+              <h3 class="text-2xl font-serif font-bold text-gray-900 mb-2">refle</h3>
+              <p class="text-gray-600 mb-4">1인 게임 개발자</p>
+              <p class="text-gray-700 leading-relaxed">
+                게임 개발에 열정을 가진 개발자로, 다양한 기술 스택을 활용하여 
+                창의적인 프로젝트를 진행하고 있습니다. 지속적인 학습과 도전을 통해 
+                실력을 향상시키는 것을 목표로 합니다.
+              </p>
+            </div>
+          </div>
+          
+          <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-white rounded-xl p-6 shadow-sm">
+              <h4 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                <svg class="w-5 h-5 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                </svg>
+                경력
+              </h4>
+              <ul class="space-y-2 text-gray-600">
+                <li>• 게임 개발 관련 프로젝트 다수 진행</li>
+                <li>• 다양한 기술 스택 학습 및 적용</li>
+                <li>• 개발 블로그 및 기술 문서 작성</li>
+              </ul>
+            </div>
+            
+            <div class="bg-white rounded-xl p-6 shadow-sm">
+              <h4 class="text-lg font-semibold text-gray-800 mb-4 flex items-center">
+                <svg class="w-5 h-5 mr-2 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                </svg>
+                역량
+              </h4>
+              <ul class="space-y-2 text-gray-600">
+                <li>• 게임 디자인 및 기획</li>
+                <li>• 프로그래밍 (다양한 언어)</li>
+                <li>• 문서 작성 및 커뮤니케이션</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Game Section -->
+    <section id="game" class="section min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-50 to-pink-50">
+      <div class="max-w-4xl mx-auto px-4 py-16">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-12 text-center">여우비</h2>
+        
+        <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12">
+          <div class="text-center mb-8">
+            <div class="w-32 h-32 bg-gradient-to-br from-purple-600 to-pink-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+              <span class="text-white font-bold text-4xl">🦊</span>
+            </div>
+            <h3 class="text-2xl font-serif font-bold text-gray-900">여우비</h3>
+            <p class="text-gray-600">REFLEACTION의 대표작</p>
+          </div>
+          
+          <div class="space-y-8">
+            <div class="reveal">
+              <h4 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                <span class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3 text-purple-600 text-sm font-bold">1</span>
+                게임 개요
+              </h4>
+              <p class="text-gray-600 pl-11 leading-relaxed">
+                여우비는 독특한 세계관과 매력적인 캐릭터를 가진 어드벤처 게임입니다.
+                플레이어는 주인공과 함께 신비로운 세계를 모험하며 다양한 이야기를 경험하게 됩니다.
+              </p>
+            </div>
+            
+            <div class="reveal">
+              <h4 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                <span class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3 text-purple-600 text-sm font-bold">2</span>
+                주요 게임플레이 특징
+              </h4>
+              <p class="text-gray-600 pl-11 leading-relaxed">
+                탐험, 퍼즐 해결, 그리고 스토리 중심의 게임플레이를 제공합니다.
+                플레이어의 선택에 따라 다양한 결말을 경험할 수 있는 branching narrative를 특징으로 합니다.
+              </p>
+            </div>
+            
+            <div class="reveal">
+              <h4 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                <span class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3 text-purple-600 text-sm font-bold">3</span>
+                세계관과 톤
+              </h4>
+              <p class="text-gray-600 pl-11 leading-relaxed">
+                동화적인 분위기와 함께 미스터리한 요소가 섞여 있는 세계관입니다.
+                밝고 따뜻한 색감 속에 숨겨진 비밀들을 찾아내는 것이 핵심입니다.
+              </p>
+            </div>
+            
+            <div class="reveal">
+              <h4 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                <span class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3 text-purple-600 text-sm font-bold">4</span>
+                주인공
+              </h4>
+              <p class="text-gray-600 pl-11 leading-relaxed">
+                호기심 많은 여우 주인공이 자신의 정체성과 세계의 비밀을 찾아 떠나는 여정을 그립니다.
+                순수하지만 강한 의지를 가진 캐릭터로 성장해 나갑니다.
+              </p>
+            </div>
+            
+            <div class="reveal">
+              <h4 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                <span class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3 text-purple-600 text-sm font-bold">5</span>
+                게임플레이 루프
+              </h4>
+              <p class="text-gray-600 pl-11 leading-relaxed">
+                탐험 → 정보 수집 → 퍼즐 해결 → 스토리 진행 → 새로운 지역 개방의 순환 구조를 가집니다.
+                각 지역에는 독특한 테마와 도전들이 준비되어 있습니다.
+              </p>
+            </div>
+            
+            <div class="reveal">
+              <h4 class="text-lg font-semibold text-gray-800 mb-3 flex items-center">
+                <span class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3 text-purple-600 text-sm font-bold">6</span>
+                시스템 상세
+              </h4>
+              <p class="text-gray-600 pl-11 leading-relaxed">
+                인벤토리 시스템, 대화 시스템, 선택 저장/로드, 엔딩 분기 등 다양한 시스템을 
+                플레이어 경험을 해치지 않는 선에서 직관적으로 구현했습니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Devlog Section -->
+    <section id="devlog" class="section min-h-screen flex items-center justify-center bg-white">
+      <div class="max-w-4xl mx-auto px-4 py-16">
+        <h2 class="text-3xl md:text-4xl font-serif font-bold text-gray-900 mb-12 text-center">Devlog</h2>
+        
+        <div class="grid md:grid-cols-2 gap-6">
+          <!-- Devlog Card 1 -->
+          <div class="devlog-card bg-gradient-to-br from-blue-50 to-purple-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow cursor-pointer" data-post="1">
+            <div class="flex items-center mb-4">
+              <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center mr-3">
+                <span class="text-white font-bold">1</span>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800">프로젝트 시작</h4>
+                <p class="text-sm text-gray-500">2024.01.15</p>
+              </div>
+            </div>
+            <p class="text-gray-600 text-sm line-clamp-3">
+              여우비 프로젝트를 처음 시작하게 된 계기와 초기 기획 과정에 대해 정리했습니다. 
+              어떤 게임을 만들고 싶은지, 어떤 기술을 사용할지 고민한 내용입니다.
+            </p>
+          </div>
+          
+          <!-- Devlog Card 2 -->
+          <div class="devlog-card bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow cursor-pointer" data-post="2">
+            <div class="flex items-center mb-4">
+              <div class="w-10 h-10 bg-purple-600 rounded-lg flex items-center justify-center mr-3">
+                <span class="text-white font-bold">2</span>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800">기술 스택 선정</h4>
+                <p class="text-sm text-gray-500">2024.01.20</p>
+              </div>
+            </div>
+            <p class="text-gray-600 text-sm line-clamp-3">
+              프로젝트에 사용할 기술 스택을 결정하는 과정을 설명합니다. 
+              여러 옵션을 비교하고 최종 선택의 이유를 정리했습니다.
+            </p>
+          </div>
+          
+          <!-- Devlog Card 3 -->
+          <div class="devlog-card bg-gradient-to-br from-pink-50 to-orange-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow cursor-pointer" data-post="3">
+            <div class="flex items-center mb-4">
+              <div class="w-10 h-10 bg-pink-600 rounded-lg flex items-center justify-center mr-3">
+                <span class="text-white font-bold">3</span>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800">캐릭터 디자인</h4>
+                <p class="text-sm text-gray-500">2024.02.01</p>
+              </div>
+            </div>
+            <p class="text-gray-600 text-sm line-clamp-3">
+              주인공 여우 캐릭터의 디자인 과정을 공유합니다. 
+              초기 스케치부터 최종 디자인까지의 변화 과정입니다.
+            </p>
+          </div>
+          
+          <!-- Devlog Card 4 -->
+          <div class="devlog-card bg-gradient-to-br from-orange-50 to-yellow-50 rounded-xl p-6 shadow-sm hover:shadow-md transition-shadow cursor-pointer" data-post="4">
+            <div class="flex items-center mb-4">
+              <div class="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center mr-3">
+                <span class="text-white font-bold">4</span>
+              </div>
+              <div>
+                <h4 class="font-semibold text-gray-800">레벨 디자인</h4>
+                <p class="text-sm text-gray-500">2024.02.15</p>
+              </div>
+            </div>
+            <p class="text-gray-600 text-sm line-clamp-3">
+              첫 번째 레벨의 디자인 과정을 설명합니다. 
+              플레이어 경험을 고려한 레이아웃과 퍼즐 배치에 대해 이야기합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+  </main>
+  
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 py-12">
+      <div class="grid md:grid-cols-2 gap-8 mb-8">
+        <div>
+          <h3 class="text-xl font-serif font-bold mb-4">REFLEACTION</h3>
+          <p class="text-gray-400 leading-relaxed">
+            창의적인 게임 개발을 목표로 하는 1인 개발 스튜디오입니다.
+            독창적인 아이디어와 열정으로 플레이어들에게 새로운 경험을 제공합니다.
+          </p>
+        </div>
+        
+        <div>
+          <h4 class="font-semibold mb-4">메뉴</h4>
+          <nav class="flex flex-col space-y-2">
+            <a href="#home" class="text-gray-400 hover:text-white transition-colors">프로젝트 소개</a>
+            <a href="#dev" class="text-gray-400 hover:text-white transition-colors">개발자 소개</a>
+            <a href="#game" class="text-gray-400 hover:text-white transition-colors">여우비</a>
+            <a href="#devlog" class="text-gray-400 hover:text-white transition-colors">Devlog</a>
+          </nav>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+        <p>&copy; 2024 REFLEACTION. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Devlog Modal -->
+  <div id="devlog-modal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[80vh] overflow-y-auto">
+      <div class="p-6 md:p-8">
+        <div class="flex items-center justify-between mb-6">
+          <h3 id="modal-title" class="text-2xl font-serif font-bold text-gray-900">제목</h3>
+          <button id="modal-close" class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <div id="modal-content" class="text-gray-600 leading-relaxed">
+          <!-- Modal content will be inserted here -->
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
 </body>
 </html>
