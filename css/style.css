@@ -258,6 +258,44 @@ h4 { font-size: 1.25rem; }
   width: 100%;
 }
 
+/* Cards with a background photo */
+.card-bg {
+  overflow: hidden;
+  color: #fff;
+  background: #171512;
+  transition: transform 0.6s ease;
+}
+
+.card-bg:hover {
+  transform: scale(1.03);
+}
+
+.card-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  transition: transform 0.6s ease;
+}
+
+.card-bg:hover .card-bg-img {
+  transform: scale(1.12);
+}
+
+.card-bg-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(15, 13, 11, 0.55) 0%, rgba(15, 13, 11, 0.88) 100%);
+}
+
+.card-bg-content {
+  position: relative;
+  z-index: 2;
+}
+
 /* Devlog Cards */
 .devlog-card {
   transition: transform var(--transition-normal), box-shadow var(--transition-normal);
@@ -420,11 +458,18 @@ h4 { font-size: 1.25rem; }
 #mobile-menu {
   max-height: 0;
   overflow: hidden;
-  transition: max-height var(--transition-normal);
+  box-sizing: border-box;
+  border-top-width: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  transition: max-height var(--transition-normal), padding var(--transition-normal), border-top-width var(--transition-normal);
 }
 
 #mobile-menu.show {
   max-height: 300px;
+  border-top-width: 1px;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
 }
 
 /* Stat rows */
